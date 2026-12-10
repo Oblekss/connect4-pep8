@@ -1,0 +1,53 @@
+connect4_original.py:5:1: E302 expected 2 blank lines, found 0
+connect4_original.py:6:2: E111 indentation is not a multiple of 4
+connect4_original.py:7:1: E302 expected 2 blank lines, found 0
+connect4_original.py:8:2: E111 indentation is not a multiple of 4
+connect4_original.py:9:2: E111 indentation is not a multiple of 4
+connect4_original.py:10:2: E111 indentation is not a multiple of 4
+connect4_original.py:11:3: E111 indentation is not a multiple of 4
+connect4_original.py:12:2: E111 indentation is not a multiple of 4
+connect4_original.py:13:1: E302 expected 2 blank lines, found 0
+connect4_original.py:14:2: E111 indentation is not a multiple of 4
+connect4_original.py:15:3: E111 indentation is not a multiple of 4
+connect4_original.py:16:4: E111 indentation is not a multiple of 4
+connect4_original.py:17:4: E111 indentation is not a multiple of 4
+connect4_original.py:18:2: E111 indentation is not a multiple of 4
+connect4_original.py:19:1: E302 expected 2 blank lines, found 0
+connect4_original.py:20:2: E111 indentation is not a multiple of 4
+connect4_original.py:21:3: E111 indentation is not a multiple of 4
+connect4_original.py:22:3: E111 indentation is not a multiple of 4
+connect4_original.py:23:4: E111 indentation is not a multiple of 4
+connect4_original.py:24:4: E111 indentation is not a multiple of 4
+connect4_original.py:25:4: E111 indentation is not a multiple of 4
+connect4_original.py:25:80: E501 line too long (86 > 79 characters)
+connect4_original.py:29:3: E111 indentation is not a multiple of 4
+connect4_original.py:30:4: E111 indentation is not a multiple of 4
+connect4_original.py:31:2: E111 indentation is not a multiple of 4
+connect4_original.py:32:1: E302 expected 2 blank lines, found 0
+connect4_original.py:33:2: E111 indentation is not a multiple of 4
+connect4_original.py:34:1: E302 expected 2 blank lines, found 0
+connect4_original.py:35:2: E111 indentation is not a multiple of 4
+connect4_original.py:36:2: E111 indentation is not a multiple of 4
+connect4_original.py:37:2: E111 indentation is not a multiple of 4
+connect4_original.py:38:3: E111 indentation is not a multiple of 4
+connect4_original.py:39:3: E111 indentation is not a multiple of 4
+connect4_original.py:40:3: E111 indentation is not a multiple of 4
+connect4_original.py:41:3: E111 indentation is not a multiple of 4
+connect4_original.py:42:4: E111 indentation is not a multiple of 4
+connect4_original.py:43:4: E111 indentation is not a multiple of 4
+connect4_original.py:44:3: E111 indentation is not a multiple of 4
+connect4_original.py:45:3: E111 indentation is not a multiple of 4
+connect4_original.py:46:3: E111 indentation is not a multiple of 4
+connect4_original.py:47:4: E111 indentation is not a multiple of 4
+connect4_original.py:48:4: E111 indentation is not a multiple of 4
+connect4_original.py:49:3: E111 indentation is not a multiple of 4
+connect4_original.py:50:4: E111 indentation is not a multiple of 4
+connect4_original.py:51:4: E111 indentation is not a multiple of 4
+connect4_original.py:52:4: E111 indentation is not a multiple of 4
+connect4_original.py:53:3: E111 indentation is not a multiple of 4
+connect4_original.py:54:4: E111 indentation is not a multiple of 4
+connect4_original.py:55:4: E111 indentation is not a multiple of 4
+connect4_original.py:56:4: E111 indentation is not a multiple of 4
+connect4_original.py:57:3: E111 indentation is not a multiple of 4
+connect4_original.py:58:1: E305 expected 2 blank lines after class or function definition, found 0
+connect4_original.py:59:2: E111 indentation is not a multiple of 4
